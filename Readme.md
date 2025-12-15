@@ -1,5 +1,3 @@
----
-
 # 🏋️ App Entrenador — LiveData i MVVM (Android)
 
 ## 📘 Context de l’activitat
