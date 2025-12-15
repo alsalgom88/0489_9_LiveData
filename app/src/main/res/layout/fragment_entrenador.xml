@@ -1,0 +1,48 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- CAPA 1: Contingut normal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <!-- GIF quadrat -->
+        <ImageView
+            android:id="@+id/ivExercici"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/desc_exercici"/>
+
+        <!-- Número de repeticions -->
+        <TextView
+            android:id="@+id/tvRepeticio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textSize="48sp"
+            android:textColor="@android:color/white"
+            android:background="#80000000"
+            android:padding="12dp"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <!-- CAPA 2: Overlay de CANVI -->
+    <TextView
+        android:id="@+id/tvCanvi"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/text_canvi"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="@color/text_canvi"
+        android:background="@color/fons_canvi"
+        android:visibility="gone"/>
+</FrameLayout>

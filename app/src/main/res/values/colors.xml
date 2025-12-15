@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Color del text principal -->
+    <color name="text_principal">#FFFFFF</color>
+
+    <!-- Color del fons quan hi ha canvi -->
+    <color name="fons_canvi">#DDDD44</color>
+
+    <!-- Color del text del missatge CANVI -->
+    <color name="text_canvi">#000000</color>
+</resources>

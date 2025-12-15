@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LiveData</string>
+    <!-- Text que es mostra quan toca canviar d'exercici -->
+    <string name="text_canvi">CANVI</string>
+
+    <!-- Descripció per accessibilitat -->
+    <string name="desc_exercici">Imatge de l\'exercici actual</string>
+</resources>
